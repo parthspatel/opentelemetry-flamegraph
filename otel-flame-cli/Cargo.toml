@@ -1,0 +1,16 @@
+[package]
+name = "otel-flame-cli"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+description = "CLI tool for rendering OpenTelemetry traces as flame graphs"
+
+[[bin]]
+name = "otel-flame"
+path = "src/main.rs"
+
+[dependencies]
+otel-flame = { path = "../otel-flame" }
+clap = { workspace = true }
+serde_json = { workspace = true }
